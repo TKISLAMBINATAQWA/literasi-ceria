@@ -28,9 +28,6 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: games
-          name: literasi-ceria-games
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
-        with:
-          artifact_name: literasi-ceria-games
