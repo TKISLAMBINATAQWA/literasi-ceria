@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f4fbf2"><meta name="description" content="Permainan edukasi anak: Taman Huruf dan Petualangan Angka.">
+<title>Literasi Ceria — Dunia Bermain</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+<header class="topbar"><a class="brand" href="./" aria-label="Literasi Ceria"><span class="brand-mark">✿</span><span>literasi<span class="brand-accent">ceria</span><small>Belajar sambil bermain</small></span></a><button class="sound-toggle" id="soundToggle" aria-pressed="true">🔊 <span>Suara aktif</span></button></header>
+<main>
+<section class="hero" id="home"><div class="hero-copy"><span class="eyebrow">🌈 TEMPAT BELAJAR PALING SERU</span><h1>Halo, teman kecil!<br><em>Yuk bermain & belajar.</em></h1><p>Pilih permainan kesukaanmu. Dengarkan suara guru, temukan jawaban, dan kumpulkan bintang!</p><div class="hero-note"><span>⭐</span><span>Belajar jadi menyenangkan setiap hari</span></div></div><div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="rainbow">🌈</div><div class="kid">🧒🏻</div><div class="flower flower-a">🌼</div><div class="flower flower-b">🌷</div><div class="cloud">☁️</div></div></section>
+<section class="choose"><div class="section-heading"><div><span class="eyebrow">PILIH PETUALANGANMU</span><h2>Mau bermain apa hari ini?</h2></div><span class="tiny-stars">✦ ✧ ✦</span></div>
+<div class="game-grid">
+<button class="game-card alphabet-card" data-game="letters"><span class="card-bubble">A B C</span><span class="game-illustration letters-illustration"><span class="letter-a">A</span><span class="apple">🍎</span><span class="butterfly">🦋</span></span><span class="game-card-text"><span class="game-kicker">KENALI HURUF</span><strong>Taman Huruf</strong><small>Ayo kenali huruf dan cocokkan gambarnya!</small><span class="play-link">Main sekarang <b>→</b></span></span></button>
+<button class="game-card number-card" data-game="numbers"><span class="card-bubble">1 2 3</span><span class="game-illustration numbers-illustration"><span class="number-big">3</span><span class="count-items">🍊 🍊 🍊</span><span class="star-doodle">⭐</span></span><span class="game-card-text"><span class="game-kicker">BELAJAR BERHITUNG</span><strong>Petualangan Angka</strong><small>Hitung benda dan pasangkan dengan angka!</small><span class="play-link">Main sekarang <b>→</b></span></span></button>
+</div></section>
+</main>
+<footer> dibuat dengan ♥ untuk teman-teman kecil <span>•</span> Literasi Ceria</footer>
+<div class="game-screen hidden" id="gameScreen"><div class="game-top"><button class="back-btn" id="backBtn">← <span>Kembali</span></button><div class="progress-wrap"><div class="progress-track"><div id="progressFill"></div></div><small id="progressText">1 / 10</small></div><button class="sound-icon" id="repeatBtn" aria-label="Ulangi suara">🔊</button></div>
+<div class="play-area"><div class="play-heading"><span class="eyebrow" id="gameEyebrow">TAMAN HURUF</span><h2 id="instruction">Ayo cari huruf yang benar!</h2><p id="subInstruction">Sentuh gambar yang cocok dengan huruf ini.</p></div><div class="target-zone" id="targetZone"><div class="target-label" id="targetLabel">HURUF APA INI?</div><div class="target-main" id="targetMain">A</div><button class="listen-btn" id="listenBtn">🔊 Dengarkan lagi</button></div><div class="choices" id="choices"></div><div class="feedback" id="feedback" aria-live="polite"></div><div class="play-bottom"><span>⭐ <b id="score">0</b> bintang</span><span>Pelan-pelan ya, kamu pasti bisa!</span></div></div></div>
+<div class="success-modal hidden" id="successModal"><div class="success-card"><div class="success-confetti">🎉 ✨ 🌟</div><div class="success-emoji">🏆</div><h2 id="successTitle">Hebat sekali!</h2><p id="successMessage">Jawabanmu benar!</p><div class="success-stars">⭐ ⭐ ⭐</div><button class="primary-btn" id="nextBtn">Lanjut bermain →</button></div></div>
+<script src="game.js"></script>
+</body></html>
